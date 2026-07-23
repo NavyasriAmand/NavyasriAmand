@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="[[NEEDS: LinkedIn URL]]"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/navyasri675454/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:navyawork8121@gmail.com"><img src="https://img.shields.io/badge/Email-navyawork8121%40gmail.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/RAG%20%C2%B7%20RecSys%20%C2%B7%20MLOps-Evaluation%20first-FBBF24?style=for-the-badge" alt="RAG, RecSys, MLOps: evaluation first"/>
 </p>
@@ -79,7 +79,7 @@ Wells Fargo taught me that a model's real metric is denominated in dollars: a fr
 ## 🤝 Quick connect
 
 <p align="center">
-  <a href="[[NEEDS: LinkedIn URL]]">
+  <a href="https://www.linkedin.com/in/navyasri675454/">
     <img src="https://img.shields.io/badge/-LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn"/>
   </a>
   <a href="mailto:navyawork8121@gmail.com">
