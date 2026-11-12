@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#1E2430"/>
+      <stop offset="100%" stop-color="#4A5568"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="18" fill="url(#g)"/>
+  <text x="56" y="88" fill="#FFFFFF" font-family="Georgia, serif" font-size="40" font-weight="bold">Navyasri Amand</text>
+  <text x="56" y="132" fill="#E2E8F0" font-family="sans-serif" font-size="18">Technical Project Manager | GenAI Platforms, FinOps, Payments, and Data Governance</text>
+  <text x="56" y="176" fill="#CBD5E1" font-family="monospace" font-size="14">Microsoft TPM | Former PhonePe TPM | MS Business Analytics | AWS + Azure + Databricks Certified</text>
+</svg>
