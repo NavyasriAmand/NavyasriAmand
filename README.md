@@ -1,58 +1,60 @@
-![Navyasri Amand](docs/banner.svg)
+<p align="center">
+  <img src="assets/profile-hero-banner.svg" alt="Navyasri Amand - Technical Project Manager" width="100%" />
+</p>
 
-# Navyasri Amand
+<p align="center">
+  <img src="https://img.shields.io/badge/Role-Technical%20Project%20Manager%20%40%20Microsoft-0F172A?style=flat-square&labelColor=090D16&color=1E3A5F" alt="Role" />
+  <img src="https://img.shields.io/badge/Focus-GenAI%20%C2%B7%20FinOps%20%C2%B7%20Data%20Systems-0F172A?style=flat-square&labelColor=090D16&color=312E81" alt="Focus" />
+  <img src="https://img.shields.io/badge/Mindset-Measure%20%C2%B7%20Govern%20%C2%B7%20Deliver-0F172A?style=flat-square&labelColor=090D16&color=0F766E" alt="Mindset" />
+</p>
 
-Technical Project Manager focused on measurable delivery predictability, GenAI platform governance, FinOps chargeback, payment API reliability, and data quality across enterprise programs.
+<p align="center">
+  <a href="https://navyasriamand.github.io/NavyasriAmand/"><img src="https://img.shields.io/badge/Portfolio-Live%20Showcase-0284C7?style=flat-square&labelColor=090D16" alt="Live Portfolio" /></a>
+  <a href="https://github.com/NavyasriAmand?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-334155?style=flat-square&labelColor=090D16" alt="GitHub Repositories" /></a>
+  <a href="mailto:navyawork8121@gmail.com"><img src="https://img.shields.io/badge/Contact-navyawork8121%40gmail.com-475569?style=flat-square&labelColor=090D16" alt="Email Contact" /></a>
+</p>
 
-- **Current Role**: Technical Project Manager at Microsoft (4-6 concurrent workstreams, 15-20 member cross-functional teams, Azure OpenAI, Azure AI Foundry, M365 Copilot, GitHub Copilot, Power BI, ~95% milestone completion).
-- **Prior Experience**: Technical Project Manager at PhonePe (UPI payment workflows, REST APIs, Postman/Swagger contract governance, 10+ Android/iOS/backend releases, ~90% sprint commitment reliability).
-- **Education & Certifications**: MS in Business Analytics (Anderson University) | AWS AI Practitioner (AIF-C01) | Azure AI Engineer Associate (AI-102) | Databricks Spark Developer | Databricks GenAI Engineer Associate.
-- **Interactive Portfolio Hub**: [Explore all 12 verified labs in the Obsidian Glass Showcase](https://navyasriamand.github.io/NavyasriAmand/)
+### About Me
 
-## Flagship Hero Systems (6 Pinned)
+I am a Technical Project Manager focused on turning complex enterprise cloud, GenAI, and payment initiatives into predictable, measurable delivery. At Microsoft, I lead 4 to 6 concurrent workstreams across 15 to 20 member engineering and product teams, coordinating Azure OpenAI, Azure AI Foundry, M365 Copilot, GitHub Copilot, and Power BI programs while sustaining roughly 95% on-time milestone completion.
 
-| Repository | Domain | Engineering Problem Solved | Verified Evidence |
-| :--- | :--- | :--- | :--- |
-| [**raid-critical-path-audit**](https://github.com/NavyasriAmand/raid-critical-path-audit) | Delivery & Governance | DAG critical-path & RAID dependency risk simulator across 4-6 concurrent workstreams. | `Critical-path slip & RAID exposure quantified` |
-| [**upi-contract-drift-gate**](https://github.com/NavyasriAmand/upi-contract-drift-gate) | Data & Payments | OpenAPI/JSON payment schema drift detector preventing silent UPI contract breaks. | `12 tests | 100.0% coverage | 18 verified metrics` |
-| [**release-readiness-base-rate**](https://github.com/NavyasriAmand/release-readiness-base-rate) | Delivery & Governance | Bayesian go/no-go release readiness gate calibrating rollout risk across mobile & backend. | `7 tests | 100.0% coverage | 18 verified metrics` |
-| [**copilot-token-cost-attribution**](https://github.com/NavyasriAmand/copilot-token-cost-attribution) | GenAI & Cloud | Token-weighted Azure OpenAI & Copilot FinOps chargeback, shadow-spend, and routing lab. | `8 tests | 100.0% coverage | 28.2% combined savings` |
-| [**genai-eval-noise-gate**](https://github.com/NavyasriAmand/genai-eval-noise-gate) | GenAI & Cloud | Paired McNemar significance, slice regression asymmetry, and LLM-as-a-Judge bias gate. | `8 tests | 100.0% coverage | Yates-corrected McNemar` |
-| [**spark-sla-skew-diagnostics**](https://github.com/NavyasriAmand/spark-sla-skew-diagnostics) | Data & Payments | Apache Spark partition-skew diagnostics, LPT idle-waste math, and 8x hot-key salting sim. | `7 tests | 100.0% coverage | 16.5x skew -> salted SLA pass` |
+Previously at PhonePe, I managed 3 to 4 concurrent workstreams across 12 to 15 member teams delivering UPI payment workflows, REST API integrations, and 10+ coordinated Android, iOS, and backend releases at roughly 90% sprint commitment reliability. I pair structured RAID and RACI governance with hands-on fluency in SQL, Python, Databricks Spark, and cloud AI architecture so technical risks surface before they turn into schedule slips.
 
-## Focused Side Labs (6)
+### Core Capabilities & Technical Stack
 
-| Repository | Domain | Engineering Problem Solved | Verified Evidence |
-| :--- | :--- | :--- | :--- |
-| [**sprint-commitment-slip-forecaster**](https://github.com/NavyasriAmand/sprint-commitment-slip-forecaster) | Delivery & Governance | Monte Carlo sprint velocity & scope-creep forecaster flagging commitment risk early. | `74 tests | 99.67% coverage | 23 verified metrics` |
-| [**raci-orphan-ownership-lint**](https://github.com/NavyasriAmand/raci-orphan-ownership-lint) | Delivery & Governance | Deterministic RACI matrix linter catching missing Accountable owners and split governance. | `19 tests | 100.0% coverage | 20 verified metrics` |
-| [**zapier-webhook-idempotency-lab**](https://github.com/NavyasriAmand/zapier-webhook-idempotency-lab) | Data & Payments | Webhook idempotency lab auditing duplicate side effects, TTL floors, and stale regressions. | `6 tests | 100.0% coverage | 100% duplicate suppression` |
-| [**powerbi-kpi-reconciliation-diff**](https://github.com/NavyasriAmand/powerbi-kpi-reconciliation-diff) | Data & Payments | Multi-grain Power BI vs. SQL warehouse diff catching Simpson offset drift and stale caches. | `7 tests | 100.0% coverage | 2 Simpson offset KPIs caught` |
-| [**vendor-sla-breach-ledger**](https://github.com/NavyasriAmand/vendor-sla-breach-ledger) | Delivery & Governance | Enterprise vendor SLA uptime audit reclassifying <72h maintenance & 30-day credit cliffs. | `7 tests | 100.0% coverage | $81.3k audited credits` |
-| [**bedrock-routing-fallback-sim**](https://github.com/NavyasriAmand/bedrock-routing-fallback-sim) | GenAI & Cloud | AWS Bedrock multi-model circuit breaker and cross-region 429 throttling fallback simulator. | `7 tests | 100.0% coverage | 99.67% availability` |
+<p align="center">
+  <img src="assets/skills-architecture.svg" alt="Core Technical and Program Pillars" width="100%" />
+</p>
 
-## Resume-to-Evidence Coverage Map
+<p align="center">
+  <img src="https://img.shields.io/badge/Azure%20DevOps-1E293B?style=flat-square&logo=azuredevops&logoColor=7DD3FC" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Jira-1E293B?style=flat-square&logo=jira&logoColor=7DD3FC" alt="Jira" />
+  <img src="https://img.shields.io/badge/MS%20Project-1E293B?style=flat-square" alt="MS Project" />
+  <img src="https://img.shields.io/badge/Power%20BI-1E293B?style=flat-square&logo=powerbi&logoColor=FBBF24" alt="Power BI" />
+  <img src="https://img.shields.io/badge/RAID%20%26%20RACI-1E293B?style=flat-square" alt="RAID and RACI" />
+  <img src="https://img.shields.io/badge/Agile%20%26%20Scrum-1E293B?style=flat-square" alt="Agile and Scrum" />
+</p>
 
-Every core claim on my resume maps directly to a deterministic, zero-dependency Python 3.12 + SQLite repository with CI verification, ADRs, and machine-checked README metrics:
+<p align="center">
+  <img src="https://img.shields.io/badge/Azure%20OpenAI-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8" alt="Azure OpenAI" />
+  <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8" alt="Azure AI Foundry" />
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-0F172A?style=flat-square&logo=amazonaws&logoColor=FBBF24" alt="AWS Bedrock" />
+  <img src="https://img.shields.io/badge/Databricks%20Spark-0F172A?style=flat-square&logo=databricks&logoColor=F87171" alt="Databricks Spark" />
+  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=7DD3FC" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/REST%20APIs%20%26%20Swagger-0F172A?style=flat-square&logo=swagger&logoColor=34D399" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Jenkins%20%26%20Grafana-0F172A?style=flat-square&logo=grafana&logoColor=FBBF24" alt="Jenkins and Grafana" />
+</p>
 
-| Resume Anchor | Executable Proof | Tier |
-| :--- | :--- | :--- |
-| Microsoft TPM: 4-6 workstreams, RAID governance, ~95% milestone completion | [`raid-critical-path-audit`](https://github.com/NavyasriAmand/raid-critical-path-audit) | Hero |
-| PhonePe TPM: UPI payment workflows, REST APIs, Postman & Swagger | [`upi-contract-drift-gate`](https://github.com/NavyasriAmand/upi-contract-drift-gate) | Hero |
-| PhonePe TPM: 10+ Android/iOS/backend releases, Jenkins, Grafana, Kibana | [`release-readiness-base-rate`](https://github.com/NavyasriAmand/release-readiness-base-rate) | Hero |
-| Microsoft TPM: Azure OpenAI, M365 Copilot, GitHub Copilot, Copilot Studio | [`copilot-token-cost-attribution`](https://github.com/NavyasriAmand/copilot-token-cost-attribution) | Hero |
-| Azure AI Engineer (AI-102) & Databricks GenAI Engineer Associate | [`genai-eval-noise-gate`](https://github.com/NavyasriAmand/genai-eval-noise-gate) | Hero |
-| Databricks Certified Associate Developer for Apache Spark | [`spark-sla-skew-diagnostics`](https://github.com/NavyasriAmand/spark-sla-skew-diagnostics) | Hero |
-| PhonePe & Microsoft: ~90-95% sprint commitment & milestone predictability | [`sprint-commitment-slip-forecaster`](https://github.com/NavyasriAmand/sprint-commitment-slip-forecaster) | Side |
-| Microsoft TPM: Cross-functional RACI & stakeholder alignment (15-20 members) | [`raci-orphan-ownership-lint`](https://github.com/NavyasriAmand/raci-orphan-ownership-lint) | Side |
-| Enterprise workflow automation & resilient webhook integration | [`zapier-webhook-idempotency-lab`](https://github.com/NavyasriAmand/zapier-webhook-idempotency-lab) | Side |
-| Microsoft TPM & MS Business Analytics: Power BI executive reporting | [`powerbi-kpi-reconciliation-diff`](https://github.com/NavyasriAmand/powerbi-kpi-reconciliation-diff) | Side |
-| Enterprise vendor governance, SLA tracking & executive QBR operations | [`vendor-sla-breach-ledger`](https://github.com/NavyasriAmand/vendor-sla-breach-ledger) | Side |
-| AWS Certified AI Practitioner (AIF-C01) & cloud AI resilience | [`bedrock-routing-fallback-sim`](https://github.com/NavyasriAmand/bedrock-routing-fallback-sim) | Side |
+### Career Journey & Credentials
 
-## Engineering Standards Across All 12 Repositories
+- **Microsoft** (Nov 2024 to Present) | Technical Project Manager: Enterprise GenAI, Azure OpenAI, Copilot rollouts, and Power BI governance across 4 to 6 workstreams.
+- **Anderson University, SC** (Sep 2023 to May 2025) | Master of Science in Business Analytics.
+- **PhonePe** (Jun 2021 to Aug 2023) | Technical Project Manager: UPI payment workflows, REST API contract alignment, and 10+ mobile and backend releases.
+- **Certifications**: AWS Certified AI Practitioner (AIF-C01) | Microsoft Certified: Azure AI Engineer Associate (AI-102) | Databricks Certified Associate Developer for Apache Spark | Databricks Certified Generative AI Engineer Associate.
 
-- **Zero external runtime dependencies**: Pure Python 3.12 stdlib + SQLite views, cross-platform (`Makefile` + Windows `verify.bat`).
-- **Machine-checked prose**: Every headline number in every README is verified programmatically against `docs/metrics.json` in CI.
-- **Realistic defect archaeology**: Each repository includes a real measurement-discovered bug fix committed in git history and locked down by regression tests.
-- **Interactive visual explorers**: Dedicated GitHub Pages with live domain simulators and Architecture Decision Records.
+<p align="center">
+  <a href="https://navyasriamand.github.io/NavyasriAmand/">
+    <img src="https://img.shields.io/badge/EXPLORE%20INTERACTIVE%20PORTFOLIO%20HUB-0F172A?style=for-the-badge&logo=githubpages&logoColor=7DD3FC" alt="Explore Interactive Portfolio Hub" />
+  </a>
+</p>

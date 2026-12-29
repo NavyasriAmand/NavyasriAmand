@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Navyasri Amand Core Technical and Program Pillars">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131926"/>
+      <stop offset="100%" stop-color="#0C1019"/>
+    </linearGradient>
+    <linearGradient id="h1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="h2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="h3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="h4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="#080B12"/>
+
+  <!-- Pillar 1 -->
+  <g transform="translate(20, 20)">
+    <rect width="275" height="280" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect width="275" height="44" rx="14" fill="url(#h1)"/>
+    <rect y="28" width="275" height="16" fill="url(#h1)"/>
+    <text x="18" y="28" fill="#FFFFFF" font-family="'DejaVu Sans', sans-serif" font-size="14" font-weight="700">01  Program &amp; Delivery</text>
+    <g fill="#E2E8F0" font-family="'DejaVu Sans', sans-serif" font-size="12.5">
+      <text x="18" y="78">&#8226;  4-6 Concurrent Workstreams</text>
+      <text x="18" y="116">&#8226;  RAID &amp; RACI Governance</text>
+      <text x="18" y="154">&#8226;  Agile / Scrum Execution</text>
+      <text x="18" y="192">&#8226;  Executive QBR &amp; SLAs</text>
+      <text x="18" y="230">&#8226;  Azure DevOps, Jira, MS Project</text>
+    </g>
+    <text x="18" y="264" fill="#7DD3FC" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">PREDICTABLE EXECUTION</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(315, 20)">
+    <rect width="275" height="280" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect width="275" height="44" rx="14" fill="url(#h2)"/>
+    <rect y="28" width="275" height="16" fill="url(#h2)"/>
+    <text x="18" y="28" fill="#FFFFFF" font-family="'DejaVu Sans', sans-serif" font-size="14" font-weight="700">02  GenAI &amp; Cloud AI</text>
+    <g fill="#E2E8F0" font-family="'DejaVu Sans', sans-serif" font-size="12.5">
+      <text x="18" y="78">&#8226;  Azure OpenAI &amp; AI Foundry</text>
+      <text x="18" y="116">&#8226;  M365 &amp; GitHub Copilot</text>
+      <text x="18" y="154">&#8226;  Copilot Studio Workflows</text>
+      <text x="18" y="192">&#8226;  LLM Eval &amp; FinOps Control</text>
+      <text x="18" y="230">&#8226;  AWS AIF-C01 &amp; Azure AI-102</text>
+    </g>
+    <text x="18" y="264" fill="#C4B5FD" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">ENTERPRISE AI ROLLOUTS</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(610, 20)">
+    <rect width="275" height="280" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect width="275" height="44" rx="14" fill="url(#h3)"/>
+    <rect y="28" width="275" height="16" fill="url(#h3)"/>
+    <text x="18" y="28" fill="#FFFFFF" font-family="'DejaVu Sans', sans-serif" font-size="14" font-weight="700">03  Data, Spark &amp; BI</text>
+    <g fill="#E2E8F0" font-family="'DejaVu Sans', sans-serif" font-size="12.5">
+      <text x="18" y="78">&#8226;  Databricks Apache Spark</text>
+      <text x="18" y="116">&#8226;  Databricks GenAI Associate</text>
+      <text x="18" y="154">&#8226;  Power BI Executive Metrics</text>
+      <text x="18" y="192">&#8226;  SQL Reconciliation &amp; Audits</text>
+      <text x="18" y="230">&#8226;  MS Business Analytics</text>
+    </g>
+    <text x="18" y="264" fill="#6EE7B7" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">DECISION-GRADE METRICS</text>
+  </g>
+
+  <!-- Pillar 4 -->
+  <g transform="translate(905, 20)">
+    <rect width="275" height="280" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect width="275" height="44" rx="14" fill="url(#h4)"/>
+    <rect y="28" width="275" height="16" fill="url(#h4)"/>
+    <text x="18" y="28" fill="#FFFFFF" font-family="'DejaVu Sans', sans-serif" font-size="14" font-weight="700">04  APIs &amp; Release Ops</text>
+    <g fill="#E2E8F0" font-family="'DejaVu Sans', sans-serif" font-size="12.5">
+      <text x="18" y="78">&#8226;  UPI Payment Workflows</text>
+      <text x="18" y="116">&#8226;  REST APIs, Postman, Swagger</text>
+      <text x="18" y="154">&#8226;  Android, iOS &amp; Backend Ship</text>
+      <text x="18" y="192">&#8226;  Jenkins CI/CD &amp; Git Flows</text>
+      <text x="18" y="230">&#8226;  Grafana &amp; Kibana Telemetry</text>
+    </g>
+    <text x="18" y="264" fill="#FDE68A" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">HIGH-RELIABILITY RELEASES</text>
+  </g>
+</svg>
