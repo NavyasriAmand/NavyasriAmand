@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-Technical%20Project%20Manager%20%40%20Microsoft-0F172A?style=flat-square&labelColor=090D16&color=1E3A5F" alt="Role" />
-  <img src="https://img.shields.io/badge/Focus-GenAI%20%C2%B7%20FinOps%20%C2%B7%20Data%20Systems-0F172A?style=flat-square&labelColor=090D16&color=312E81" alt="Focus" />
-  <img src="https://img.shields.io/badge/Mindset-Measure%20%C2%B7%20Govern%20%C2%B7%20Deliver-0F172A?style=flat-square&labelColor=090D16&color=0F766E" alt="Mindset" />
+  <img src="https://img.shields.io/badge/Role-Technical%20Project%20Manager%20%40%20Microsoft-7C633E?style=flat-square&labelColor=1F1913" alt="Role" />
+  <img src="https://img.shields.io/badge/Focus-GenAI%20%C2%B7%20FinOps%20%C2%B7%20Data%20Systems-9A7B4F?style=flat-square&labelColor=1F1913" alt="Focus" />
+  <img src="https://img.shields.io/badge/Mindset-Measure%20%C2%B7%20Govern%20%C2%B7%20Deliver-5C4930?style=flat-square&labelColor=1F1913" alt="Mindset" />
 </p>
 
 <p align="center">
-  <a href="https://navyasriamand.github.io/NavyasriAmand/"><img src="https://img.shields.io/badge/Portfolio-Live%20Showcase-0284C7?style=flat-square&labelColor=090D16" alt="Live Portfolio" /></a>
-  <a href="https://github.com/NavyasriAmand?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-334155?style=flat-square&labelColor=090D16" alt="GitHub Repositories" /></a>
-  <a href="mailto:navyawork8121@gmail.com"><img src="https://img.shields.io/badge/Contact-navyawork8121%40gmail.com-475569?style=flat-square&labelColor=090D16" alt="Email Contact" /></a>
+  <a href="https://navyasriamand.github.io/NavyasriAmand/"><img src="https://img.shields.io/badge/Portfolio-Live%20Showcase-B08D57?style=flat-square&labelColor=1F1913" alt="Live Portfolio" /></a>
+  <a href="https://github.com/NavyasriAmand?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-6B563B?style=flat-square&labelColor=1F1913" alt="GitHub Repositories" /></a>
+  <a href="mailto:navyawork8121@gmail.com"><img src="https://img.shields.io/badge/Contact-navyawork8121%40gmail.com-4A3C2B?style=flat-square&labelColor=1F1913" alt="Email Contact" /></a>
 </p>
 
 ### About Me
@@ -27,23 +27,23 @@ Previously at PhonePe, I managed 3 to 4 concurrent workstreams across 12 to 15 m
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Azure%20DevOps-1E293B?style=flat-square&logo=azuredevops&logoColor=7DD3FC" alt="Azure DevOps" />
-  <img src="https://img.shields.io/badge/Jira-1E293B?style=flat-square&logo=jira&logoColor=7DD3FC" alt="Jira" />
-  <img src="https://img.shields.io/badge/MS%20Project-1E293B?style=flat-square" alt="MS Project" />
-  <img src="https://img.shields.io/badge/Power%20BI-1E293B?style=flat-square&logo=powerbi&logoColor=FBBF24" alt="Power BI" />
-  <img src="https://img.shields.io/badge/RAID%20%26%20RACI-1E293B?style=flat-square" alt="RAID and RACI" />
-  <img src="https://img.shields.io/badge/Agile%20%26%20Scrum-1E293B?style=flat-square" alt="Agile and Scrum" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps-3E3224?style=flat-square&logo=azuredevops&logoColor=DFD2B2" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Jira-3E3224?style=flat-square&logo=jira&logoColor=DFD2B2" alt="Jira" />
+  <img src="https://img.shields.io/badge/MS%20Project-3E3224?style=flat-square" alt="MS Project" />
+  <img src="https://img.shields.io/badge/Power%20BI-3E3224?style=flat-square&logo=powerbi&logoColor=E7C888" alt="Power BI" />
+  <img src="https://img.shields.io/badge/RAID%20%26%20RACI-3E3224?style=flat-square" alt="RAID and RACI" />
+  <img src="https://img.shields.io/badge/Agile%20%26%20Scrum-3E3224?style=flat-square" alt="Agile and Scrum" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Azure%20OpenAI-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8" alt="Azure OpenAI" />
-  <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8" alt="Azure AI Foundry" />
-  <img src="https://img.shields.io/badge/AWS%20Bedrock-0F172A?style=flat-square&logo=amazonaws&logoColor=FBBF24" alt="AWS Bedrock" />
-  <img src="https://img.shields.io/badge/Databricks%20Spark-0F172A?style=flat-square&logo=databricks&logoColor=F87171" alt="Databricks Spark" />
-  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=7DD3FC" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/REST%20APIs%20%26%20Swagger-0F172A?style=flat-square&logo=swagger&logoColor=34D399" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Jenkins%20%26%20Grafana-0F172A?style=flat-square&logo=grafana&logoColor=FBBF24" alt="Jenkins and Grafana" />
+  <img src="https://img.shields.io/badge/Azure%20OpenAI-261E16?style=flat-square&logo=microsoftazure&logoColor=E7C888" alt="Azure OpenAI" />
+  <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-261E16?style=flat-square&logo=microsoftazure&logoColor=E7C888" alt="Azure AI Foundry" />
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-261E16?style=flat-square&logo=amazonaws&logoColor=DFD2B2" alt="AWS Bedrock" />
+  <img src="https://img.shields.io/badge/Databricks%20Spark-261E16?style=flat-square&logo=databricks&logoColor=E7C888" alt="Databricks Spark" />
+  <img src="https://img.shields.io/badge/Python-261E16?style=flat-square&logo=python&logoColor=DFD2B2" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-261E16?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/REST%20APIs%20%26%20Swagger-261E16?style=flat-square&logo=swagger&logoColor=DFD2B2" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Jenkins%20%26%20Grafana-261E16?style=flat-square&logo=grafana&logoColor=E7C888" alt="Jenkins and Grafana" />
 </p>
 
 ### Career Journey & Credentials
@@ -55,6 +55,6 @@ Previously at PhonePe, I managed 3 to 4 concurrent workstreams across 12 to 15 m
 
 <p align="center">
   <a href="https://navyasriamand.github.io/NavyasriAmand/">
-    <img src="https://img.shields.io/badge/EXPLORE%20INTERACTIVE%20PORTFOLIO%20HUB-0F172A?style=for-the-badge&logo=githubpages&logoColor=7DD3FC" alt="Explore Interactive Portfolio Hub" />
+    <img src="https://img.shields.io/badge/EXPLORE%20INTERACTIVE%20PORTFOLIO%20HUB-261E16?style=for-the-badge&logo=githubpages&logoColor=E7C888" alt="Explore Interactive Portfolio Hub" />
   </a>
 </p>

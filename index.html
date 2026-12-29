@@ -7,264 +7,338 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <nav class="nav">
-    <div class="brand">Navyasri Amand</div>
-    <div class="nav-links">
-      <a href="#portfolio">12 Labs</a>
-      <a href="#coverage">Resume Coverage</a>
-      <a href="https://github.com/NavyasriAmand" target="_blank" rel="noopener">GitHub</a>
-      <button id="themeToggle" class="btn-glass" type="button">Light Glass</button>
-    </div>
-  </nav>
-  <main>
-    <section class="glass-card">
-      <span class="pill">Technical Project Manager &middot; AI, Payments &amp; Data Systems</span>
-      <h1>12 deterministic engineering labs proving delivery, FinOps, and AI governance at scale.</h1>
-      <p class="lead">
-        Technical Project Manager at Microsoft (former PhonePe TPM, MS in Business Analytics). Every repository below
-        is zero-dependency Python 3.12 + SQLite with automated CI verification, realistic defect archaeology, and live interactive explorers.
-      </p>
-      <div class="kpi-grid">
-        <div class="kpi"><div class="kpi-label">Verified Repositories</div><div class="kpi-value">12 (6H / 6S)</div></div>
-        <div class="kpi"><div class="kpi-label">Cloud &amp; AI Certs</div><div class="kpi-value">4 Active</div></div>
-        <div class="kpi"><div class="kpi-label">External Runtime Deps</div><div class="kpi-value">0</div></div>
-        <div class="kpi"><div class="kpi-label">Audit Line Coverage</div><div class="kpi-value">99.7-100%</div></div>
+  <div class="shell">
+    <nav class="nav">
+      <a class="brand" href="#top"><span class="brand-dot"></span> Navyasri Amand</a>
+      <div class="nav-links">
+        <a href="#spotlight">Spotlight</a>
+        <a href="#craft">My Craft</a>
+        <a href="#journey">Journey</a>
+        <a href="#systems">Systems</a>
+        <a href="https://github.com/NavyasriAmand" target="_blank" rel="noopener">GitHub</a>
+        <button class="mode-btn" id="modeToggle" type="button">Warm Espresso</button>
       </div>
-    </section>
+    </nav>
 
-    <section id="portfolio" class="glass-card">
-      <h2>Interactive 12-Project Portfolio Explorer</h2>
-      <div class="controls">
-        <div class="filter-group">
-          <button class="filter-btn active" data-filter="ALL" type="button">All (12)</button>
-          <button class="filter-btn" data-filter="Hero" type="button">Hero (6)</button>
-          <button class="filter-btn" data-filter="Side" type="button">Side (6)</button>
-          <button class="filter-btn" data-filter="GenAI &amp; Cloud" type="button">GenAI &amp; Cloud</button>
-          <button class="filter-btn" data-filter="Delivery &amp; Governance" type="button">Delivery &amp; Governance</button>
-          <button class="filter-btn" data-filter="Data &amp; Payments" type="button">Data &amp; Payments</button>
+    <section class="hero-wrap" id="top">
+      <div class="hero-stage">
+        <img class="hero-banner" src="assets/profile-hero-banner.svg" alt="Navyasri Amand Animated Hero Banner" />
+        <div class="hero-meta">
+          <div>
+            <span class="eyebrow">Technical Project Manager  |  Cloud, GenAI &amp; Data Systems</span>
+            <h1>Turning complex delivery into verifiable engineering systems.</h1>
+            <p class="hero-copy">
+              Leading multi-workstream enterprise programs across Azure OpenAI, Copilot platforms, UPI payment workflows, and Databricks Spark analytics. Every lab below pairs executive governance with runnable Python and SQLite diagnostics.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#systems">Explore 12 Systems</a>
+            <a class="btn-ghost" href="mailto:navyawork8121@gmail.com">Get in Touch</a>
+          </div>
         </div>
-        <input id="searchInput" class="search-box" type="search" placeholder="Search repos, Spark, FinOps, UPI..." />
       </div>
-      <div class="repo-grid" id="repoGrid">
-        <article class="repo-card" data-tier="Hero" data-domain="Delivery & Governance" data-search="raid-critical-path-audit dag critical-path & raid dependency risk simulator across 4-6 concurrent workstreams. delivery & governance microsoft tpm: 4-6 workstreams, raid governance, ~95% milestone completion">
+
+      <div class="jump-rail" aria-label="Quick Discipline Jump">
+        <button class="rail-pill" type="button" data-jump="GenAI &amp; Cloud"><span>01</span> GenAI</button>
+        <button class="rail-pill" type="button" data-jump="Delivery &amp; Governance"><span>02</span> Delivery</button>
+        <button class="rail-pill" type="button" data-jump="Data &amp; Payments"><span>03</span> Data</button>
+      </div>
+    </section>
+
+    <section id="spotlight">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Selected Highlights</span>
+          <h2>Signature Systems</h2>
+        </div>
+        <p class="sec-sub">Three interactive explorers spanning AI FinOps, statistical evaluation, and distributed data SLAs.</p>
+      </div>
+
+      <div class="spotlight-grid">
+        <article class="spot-card">
           <div>
-            <div class="repo-top"><span class="badge">Hero</span><span class="badge">Delivery & Governance</span></div>
-            <div class="repo-title">raid-critical-path-audit</div>
-            <p class="repo-desc">DAG critical-path & RAID dependency risk simulator across 4-6 concurrent workstreams.</p>
-          </div>
-          <div>
-            <div class="repo-meta">Critical-path slip & RAID exposure quantified</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/raid-critical-path-audit" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/raid-critical-path-audit/" target="_blank" rel="noopener">Live Explorer</a>
+            <div class="spot-top">
+              <div class="glyph-tile">01</div>
+              <span class="spot-dot"></span>
             </div>
+            <h3>Copilot Token Cost Attribution</h3>
+            <p>Token-weighted Azure OpenAI and M365 Copilot chargeback engine separating true team spend from shadow usage and routing waste.</p>
+            <span class="metric-chip">28.2% modeled spend reduction</span>
+          </div>
+          <div class="card-links">
+            <a class="live" href="https://navyasriamand.github.io/copilot-token-cost-attribution/" target="_blank" rel="noopener">Live Explorer</a>
+            <a href="https://github.com/NavyasriAmand/copilot-token-cost-attribution" target="_blank" rel="noopener">Source</a>
           </div>
         </article>
-<article class="repo-card" data-tier="Hero" data-domain="Data & Payments" data-search="upi-contract-drift-gate openapi/json payment schema drift detector preventing silent upi contract breaks. data & payments phonepe tpm: upi payment workflows, rest apis, postman & swagger">
+
+        <article class="spot-card">
           <div>
-            <div class="repo-top"><span class="badge">Hero</span><span class="badge">Data & Payments</span></div>
-            <div class="repo-title">upi-contract-drift-gate</div>
-            <p class="repo-desc">OpenAPI/JSON payment schema drift detector preventing silent UPI contract breaks.</p>
-          </div>
-          <div>
-            <div class="repo-meta">12 tests | 100.0% coverage | 18 verified metrics</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/upi-contract-drift-gate" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/upi-contract-drift-gate/" target="_blank" rel="noopener">Live Explorer</a>
+            <div class="spot-top">
+              <div class="glyph-tile">02</div>
+              <span class="spot-dot"></span>
             </div>
+            <h3>GenAI Eval Noise Gate</h3>
+            <p>Paired McNemar significance and slice regression gate separating real model upgrades from small-sample noise and judge inflation.</p>
+            <span class="metric-chip">Catches -12.0% policy slice drop</span>
+          </div>
+          <div class="card-links">
+            <a class="live" href="https://navyasriamand.github.io/genai-eval-noise-gate/" target="_blank" rel="noopener">Live Explorer</a>
+            <a href="https://github.com/NavyasriAmand/genai-eval-noise-gate" target="_blank" rel="noopener">Source</a>
           </div>
         </article>
-<article class="repo-card" data-tier="Hero" data-domain="Delivery & Governance" data-search="release-readiness-base-rate bayesian go/no-go release readiness gate calibrating rollout risk across mobile & backend. delivery & governance phonepe tpm: 10+ android/ios/backend releases, jenkins, grafana, kibana">
+
+        <article class="spot-card">
           <div>
-            <div class="repo-top"><span class="badge">Hero</span><span class="badge">Delivery & Governance</span></div>
-            <div class="repo-title">release-readiness-base-rate</div>
-            <p class="repo-desc">Bayesian go/no-go release readiness gate calibrating rollout risk across mobile & backend.</p>
-          </div>
-          <div>
-            <div class="repo-meta">7 tests | 100.0% coverage | 18 verified metrics</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/release-readiness-base-rate" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/release-readiness-base-rate/" target="_blank" rel="noopener">Live Explorer</a>
+            <div class="spot-top">
+              <div class="glyph-tile">03</div>
+              <span class="spot-dot"></span>
             </div>
+            <h3>Spark SLA Skew Diagnostics</h3>
+            <p>Apache Spark partition-skew diagnostic lab demonstrating why 8x hot-key salting outperforms 4x executor autoscaling on skewed joins.</p>
+            <span class="metric-chip">57.3% wall-clock reduction</span>
           </div>
-        </article>
-<article class="repo-card" data-tier="Hero" data-domain="GenAI & Cloud" data-search="copilot-token-cost-attribution token-weighted azure openai & copilot finops chargeback, shadow-spend, and routing lab. genai & cloud microsoft tpm: azure openai, m365 copilot, github copilot, copilot studio">
-          <div>
-            <div class="repo-top"><span class="badge">Hero</span><span class="badge">GenAI & Cloud</span></div>
-            <div class="repo-title">copilot-token-cost-attribution</div>
-            <p class="repo-desc">Token-weighted Azure OpenAI & Copilot FinOps chargeback, shadow-spend, and routing lab.</p>
-          </div>
-          <div>
-            <div class="repo-meta">8 tests | 100.0% coverage | 28.2% combined savings</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/copilot-token-cost-attribution" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/copilot-token-cost-attribution/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
-          </div>
-        </article>
-<article class="repo-card" data-tier="Hero" data-domain="GenAI & Cloud" data-search="genai-eval-noise-gate paired mcnemar significance, slice regression asymmetry, and llm-as-a-judge bias gate. genai & cloud azure ai engineer (ai-102) & databricks genai engineer associate">
-          <div>
-            <div class="repo-top"><span class="badge">Hero</span><span class="badge">GenAI & Cloud</span></div>
-            <div class="repo-title">genai-eval-noise-gate</div>
-            <p class="repo-desc">Paired McNemar significance, slice regression asymmetry, and LLM-as-a-Judge bias gate.</p>
-          </div>
-          <div>
-            <div class="repo-meta">8 tests | 100.0% coverage | Yates-corrected McNemar</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/genai-eval-noise-gate" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/genai-eval-noise-gate/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
-          </div>
-        </article>
-<article class="repo-card" data-tier="Hero" data-domain="Data & Payments" data-search="spark-sla-skew-diagnostics apache spark partition-skew diagnostics, lpt idle-waste math, and 8x hot-key salting sim. data & payments databricks certified associate developer for apache spark">
-          <div>
-            <div class="repo-top"><span class="badge">Hero</span><span class="badge">Data & Payments</span></div>
-            <div class="repo-title">spark-sla-skew-diagnostics</div>
-            <p class="repo-desc">Apache Spark partition-skew diagnostics, LPT idle-waste math, and 8x hot-key salting sim.</p>
-          </div>
-          <div>
-            <div class="repo-meta">7 tests | 100.0% coverage | 16.5x skew -> salted SLA pass</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/spark-sla-skew-diagnostics" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/spark-sla-skew-diagnostics/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
-          </div>
-        </article>
-<article class="repo-card" data-tier="Side" data-domain="Delivery & Governance" data-search="sprint-commitment-slip-forecaster monte carlo sprint velocity & scope-creep forecaster flagging commitment risk early. delivery & governance phonepe & microsoft: ~90-95% sprint commitment & milestone predictability">
-          <div>
-            <div class="repo-top"><span class="badge">Side</span><span class="badge">Delivery & Governance</span></div>
-            <div class="repo-title">sprint-commitment-slip-forecaster</div>
-            <p class="repo-desc">Monte Carlo sprint velocity & scope-creep forecaster flagging commitment risk early.</p>
-          </div>
-          <div>
-            <div class="repo-meta">74 tests | 99.67% coverage | 23 verified metrics</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/sprint-commitment-slip-forecaster" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/sprint-commitment-slip-forecaster/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
-          </div>
-        </article>
-<article class="repo-card" data-tier="Side" data-domain="Delivery & Governance" data-search="raci-orphan-ownership-lint deterministic raci matrix linter catching missing accountable owners and split governance. delivery & governance microsoft tpm: cross-functional raci & stakeholder alignment (15-20 members)">
-          <div>
-            <div class="repo-top"><span class="badge">Side</span><span class="badge">Delivery & Governance</span></div>
-            <div class="repo-title">raci-orphan-ownership-lint</div>
-            <p class="repo-desc">Deterministic RACI matrix linter catching missing Accountable owners and split governance.</p>
-          </div>
-          <div>
-            <div class="repo-meta">19 tests | 100.0% coverage | 20 verified metrics</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/raci-orphan-ownership-lint" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/raci-orphan-ownership-lint/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
-          </div>
-        </article>
-<article class="repo-card" data-tier="Side" data-domain="Data & Payments" data-search="zapier-webhook-idempotency-lab webhook idempotency lab auditing duplicate side effects, ttl floors, and stale regressions. data & payments enterprise workflow automation & resilient webhook integration">
-          <div>
-            <div class="repo-top"><span class="badge">Side</span><span class="badge">Data & Payments</span></div>
-            <div class="repo-title">zapier-webhook-idempotency-lab</div>
-            <p class="repo-desc">Webhook idempotency lab auditing duplicate side effects, TTL floors, and stale regressions.</p>
-          </div>
-          <div>
-            <div class="repo-meta">6 tests | 100.0% coverage | 100% duplicate suppression</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/zapier-webhook-idempotency-lab" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/zapier-webhook-idempotency-lab/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
-          </div>
-        </article>
-<article class="repo-card" data-tier="Side" data-domain="Data & Payments" data-search="powerbi-kpi-reconciliation-diff multi-grain power bi vs. sql warehouse diff catching simpson offset drift and stale caches. data & payments microsoft tpm & ms business analytics: power bi executive reporting">
-          <div>
-            <div class="repo-top"><span class="badge">Side</span><span class="badge">Data & Payments</span></div>
-            <div class="repo-title">powerbi-kpi-reconciliation-diff</div>
-            <p class="repo-desc">Multi-grain Power BI vs. SQL warehouse diff catching Simpson offset drift and stale caches.</p>
-          </div>
-          <div>
-            <div class="repo-meta">7 tests | 100.0% coverage | 2 Simpson offset KPIs caught</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/powerbi-kpi-reconciliation-diff" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/powerbi-kpi-reconciliation-diff/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
-          </div>
-        </article>
-<article class="repo-card" data-tier="Side" data-domain="Delivery & Governance" data-search="vendor-sla-breach-ledger enterprise vendor sla uptime audit reclassifying <72h maintenance & 30-day credit cliffs. delivery & governance enterprise vendor governance, sla tracking & executive qbr operations">
-          <div>
-            <div class="repo-top"><span class="badge">Side</span><span class="badge">Delivery & Governance</span></div>
-            <div class="repo-title">vendor-sla-breach-ledger</div>
-            <p class="repo-desc">Enterprise vendor SLA uptime audit reclassifying <72h maintenance & 30-day credit cliffs.</p>
-          </div>
-          <div>
-            <div class="repo-meta">7 tests | 100.0% coverage | $81.3k audited credits</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/vendor-sla-breach-ledger" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/vendor-sla-breach-ledger/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
-          </div>
-        </article>
-<article class="repo-card" data-tier="Side" data-domain="GenAI & Cloud" data-search="bedrock-routing-fallback-sim aws bedrock multi-model circuit breaker and cross-region 429 throttling fallback simulator. genai & cloud aws certified ai practitioner (aif-c01) & cloud ai resilience">
-          <div>
-            <div class="repo-top"><span class="badge">Side</span><span class="badge">GenAI & Cloud</span></div>
-            <div class="repo-title">bedrock-routing-fallback-sim</div>
-            <p class="repo-desc">AWS Bedrock multi-model circuit breaker and cross-region 429 throttling fallback simulator.</p>
-          </div>
-          <div>
-            <div class="repo-meta">7 tests | 100.0% coverage | 99.67% availability</div>
-            <div class="repo-links">
-              <a href="https://github.com/NavyasriAmand/bedrock-routing-fallback-sim" target="_blank" rel="noopener">Repository</a>
-              <a href="https://navyasriamand.github.io/bedrock-routing-fallback-sim/" target="_blank" rel="noopener">Live Explorer</a>
-            </div>
+          <div class="card-links">
+            <a class="live" href="https://navyasriamand.github.io/spark-sla-skew-diagnostics/" target="_blank" rel="noopener">Live Explorer</a>
+            <a href="https://github.com/NavyasriAmand/spark-sla-skew-diagnostics" target="_blank" rel="noopener">Source</a>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="coverage" class="glass-card">
-      <h2>Resume-to-Evidence Coverage Matrix</h2>
-      <table>
-        <thead><tr><th>Resume Anchor</th><th>Repository</th><th>Tier</th><th>Verified Proof</th></tr></thead>
-        <tbody><tr><td>Microsoft TPM: 4-6 workstreams, RAID governance, ~95% milestone completion</td><td><code>raid-critical-path-audit</code></td><td>Hero</td><td>Critical-path slip & RAID exposure quantified</td></tr>
-<tr><td>PhonePe TPM: UPI payment workflows, REST APIs, Postman & Swagger</td><td><code>upi-contract-drift-gate</code></td><td>Hero</td><td>12 tests | 100.0% coverage | 18 verified metrics</td></tr>
-<tr><td>PhonePe TPM: 10+ Android/iOS/backend releases, Jenkins, Grafana, Kibana</td><td><code>release-readiness-base-rate</code></td><td>Hero</td><td>7 tests | 100.0% coverage | 18 verified metrics</td></tr>
-<tr><td>Microsoft TPM: Azure OpenAI, M365 Copilot, GitHub Copilot, Copilot Studio</td><td><code>copilot-token-cost-attribution</code></td><td>Hero</td><td>8 tests | 100.0% coverage | 28.2% combined savings</td></tr>
-<tr><td>Azure AI Engineer (AI-102) & Databricks GenAI Engineer Associate</td><td><code>genai-eval-noise-gate</code></td><td>Hero</td><td>8 tests | 100.0% coverage | Yates-corrected McNemar</td></tr>
-<tr><td>Databricks Certified Associate Developer for Apache Spark</td><td><code>spark-sla-skew-diagnostics</code></td><td>Hero</td><td>7 tests | 100.0% coverage | 16.5x skew -> salted SLA pass</td></tr>
-<tr><td>PhonePe & Microsoft: ~90-95% sprint commitment & milestone predictability</td><td><code>sprint-commitment-slip-forecaster</code></td><td>Side</td><td>74 tests | 99.67% coverage | 23 verified metrics</td></tr>
-<tr><td>Microsoft TPM: Cross-functional RACI & stakeholder alignment (15-20 members)</td><td><code>raci-orphan-ownership-lint</code></td><td>Side</td><td>19 tests | 100.0% coverage | 20 verified metrics</td></tr>
-<tr><td>Enterprise workflow automation & resilient webhook integration</td><td><code>zapier-webhook-idempotency-lab</code></td><td>Side</td><td>6 tests | 100.0% coverage | 100% duplicate suppression</td></tr>
-<tr><td>Microsoft TPM & MS Business Analytics: Power BI executive reporting</td><td><code>powerbi-kpi-reconciliation-diff</code></td><td>Side</td><td>7 tests | 100.0% coverage | 2 Simpson offset KPIs caught</td></tr>
-<tr><td>Enterprise vendor governance, SLA tracking & executive QBR operations</td><td><code>vendor-sla-breach-ledger</code></td><td>Side</td><td>7 tests | 100.0% coverage | $81.3k audited credits</td></tr>
-<tr><td>AWS Certified AI Practitioner (AIF-C01) & cloud AI resilience</td><td><code>bedrock-routing-fallback-sim</code></td><td>Side</td><td>7 tests | 100.0% coverage | 99.67% availability</td></tr></tbody>
-      </table>
+    <section id="craft">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Interactive Capability Matrix</span>
+          <h2>My Craft</h2>
+        </div>
+        <p class="sec-sub">Switch disciplines to inspect technical depth, operating playbooks, and core toolchains.</p>
+      </div>
+
+      <div class="craft-panel">
+        <div class="craft-tabs" id="craftTabs"></div>
+        <div class="craft-body">
+          <div id="craftMeters"></div>
+          <div class="craft-note" id="craftNote"></div>
+        </div>
+      </div>
     </section>
-  </main>
-  <footer>Navyasri Amand &middot; Obsidian Glass Portfolio Hub &middot; Zero-Dependency Engineering Proof</footer>
+
+    <section id="journey">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Experience &amp; Credentials</span>
+          <h2>Career Journey</h2>
+        </div>
+        <p class="sec-sub">Grounded in enterprise program leadership, graduate business analytics, and cloud AI certifications.</p>
+      </div>
+
+      <div class="journey-grid">
+        <article class="journey-card">
+          <span class="journey-date">Nov 2024 to Present</span>
+          <h3>Microsoft  |  Technical Project Manager</h3>
+          <p>Directing 4 to 6 concurrent workstreams across 15 to 20 member teams shipping Azure OpenAI, Azure AI Foundry, Copilot, and Power BI initiatives at ~95% milestone completion.</p>
+        </article>
+        <article class="journey-card">
+          <span class="journey-date">Sep 2023 to May 2025</span>
+          <h3>Anderson University, SC</h3>
+          <p>Master of Science in Business Analytics, strengthening statistical inference, KPI reconciliation, and executive decision modeling.</p>
+        </article>
+        <article class="journey-card">
+          <span class="journey-date">Jun 2021 to Aug 2023</span>
+          <h3>PhonePe  |  Technical Project Manager</h3>
+          <p>Led 3 to 4 concurrent workstreams across 12 to 15 member teams delivering UPI payment workflows, REST API contracts, and 10+ mobile and backend releases at ~90% sprint reliability.</p>
+        </article>
+      </div>
+
+      <div class="cert-strip">
+        <div class="cert-pill"><small>Microsoft</small>Azure AI Engineer Associate (AI-102)</div>
+        <div class="cert-pill"><small>AWS</small>Certified AI Practitioner (AIF-C01)</div>
+        <div class="cert-pill"><small>Databricks</small>Apache Spark Developer</div>
+        <div class="cert-pill"><small>Databricks</small>GenAI Engineer Associate</div>
+      </div>
+    </section>
+
+    <section id="systems">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Interactive Systems Gallery</span>
+          <h2>All 12 Engineering Labs</h2>
+        </div>
+        <p class="sec-sub">Filter by domain or search by capability to launch any live interactive explorer.</p>
+      </div>
+
+      <div class="gallery-controls">
+        <div class="filter-bar" id="filterBar"></div>
+        <input class="search-box" id="searchInput" type="search" placeholder="Search systems, tools, or topics..." />
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <footer class="footer">
+      <span>Navyasri Amand  |  Technical Project Manager</span>
+      <span>
+        <a href="https://github.com/NavyasriAmand" target="_blank" rel="noopener">GitHub</a> &middot;
+        <a href="mailto:navyawork8121@gmail.com">navyawork8121@gmail.com</a>
+      </span>
+    </footer>
+  </div>
+
   <script>
-    const toggle = document.getElementById("themeToggle");
-    toggle.addEventListener("click", () => {
-      document.body.classList.toggle("light-glass");
-      toggle.textContent = document.body.classList.contains("light-glass") ? "Obsidian Glass" : "Light Glass";
+    const CRAFT = {
+      "Program & Delivery": {
+        title: "Predictable Multi-Workstream Execution",
+        summary: "Structuring 4 to 6 parallel engineering workstreams with quantitative dependency tracking, clear RACI accountability, and proactive risk escalation.",
+        tools: ["Azure DevOps", "Jira", "MS Project", "RAID Logs", "RACI Governance", "Executive QBRs"],
+        meters: [
+          ["Critical-Path & Dependency Modeling", 96],
+          ["RAID, RACI & Vendor SLA Governance", 95],
+          ["Agile Sprint & Milestone Forecasting", 93],
+          ["Cross-Functional Executive Alignment", 96]
+        ]
+      },
+      "GenAI & Cloud AI": {
+        title: "Production GenAI Governance & FinOps",
+        summary: "Guiding enterprise Azure OpenAI, Copilot, and AWS Bedrock rollouts with statistical evaluation gates, token chargeback visibility, and throttling resilience.",
+        tools: ["Azure OpenAI", "Azure AI Foundry", "M365 Copilot", "GitHub Copilot", "AWS Bedrock", "Copilot Studio"],
+        meters: [
+          ["GenAI Program Delivery & Adoption", 95],
+          ["LLM Evaluation & Regression Gating", 92],
+          ["Token FinOps & Routing Economics", 93],
+          ["Multi-Model Fallback & Resilience", 90]
+        ]
+      },
+      "Data, Spark & BI": {
+        title: "Decision-Grade Analytics & Pipeline SLAs",
+        summary: "Ensuring executive Power BI dashboards reconcile cleanly to SQL warehouse grains while diagnosing distributed Apache Spark bottlenecks before SLAs breach.",
+        tools: ["Databricks Spark", "Power BI", "SQL", "SQLite", "Python", "KPI Reconciliation"],
+        meters: [
+          ["Power BI & SQL Metric Parity", 94],
+          ["Spark Partition-Skew Diagnostics", 91],
+          ["Statistical Testing & Forecasting", 92],
+          ["Executive KPI Architecture", 95]
+        ]
+      },
+      "Payments & Release Ops": {
+        title: "High-Reliability API & Mobile Releases",
+        summary: "Coordinating Android, iOS, and backend payment launches with strict OpenAPI schema drift checks, webhook idempotency controls, and Bayesian release gates.",
+        tools: ["UPI Workflows", "REST APIs", "Postman", "Swagger / OpenAPI", "Jenkins", "Grafana & Kibana"],
+        meters: [
+          ["UPI Payment Workflow Delivery", 95],
+          ["REST / OpenAPI Contract Governance", 93],
+          ["Multi-Platform Release Readiness", 94],
+          ["Webhook Idempotency & Observability", 90]
+        ]
+      }
+    };
+
+    const SYSTEMS = [
+      { slug: "copilot-token-cost-attribution", title: "Copilot Token Cost Attribution", domain: "GenAI & Cloud", desc: "Token-weighted Azure OpenAI and M365 Copilot FinOps chargeback engine quantifying shadow spend and routing savings.", tags: ["Azure OpenAI", "FinOps", "Copilot"] },
+      { slug: "genai-eval-noise-gate", title: "GenAI Eval Noise Gate", domain: "GenAI & Cloud", desc: "Paired McNemar significance, slice regression asymmetry, and LLM-as-a-Judge bias auditing gate.", tags: ["LLM Eval", "McNemar", "Azure AI"] },
+      { slug: "bedrock-routing-fallback-sim", title: "Bedrock Routing Fallback Sim", domain: "GenAI & Cloud", desc: "AWS Bedrock throttling and multi-model circuit-breaker simulator balancing availability gains against retry amplification.", tags: ["AWS Bedrock", "Circuit Breaker", "Resilience"] },
+      { slug: "raid-critical-path-audit", title: "RAID Critical Path Audit", domain: "Delivery & Governance", desc: "Multi-workstream DAG critical-path and RAID dependency simulator quantifying schedule slip exposure.", tags: ["DAG", "RAID", "Program Delivery"] },
+      { slug: "release-readiness-base-rate", title: "Release Readiness Base Rate", domain: "Delivery & Governance", desc: "Bayesian go/no-go release gate calibrating Android, iOS, and backend rollout risk against historical base rates.", tags: ["Bayesian", "Releases", "Jenkins"] },
+      { slug: "sprint-commitment-slip-forecaster", title: "Sprint Commitment Slip Forecaster", domain: "Delivery & Governance", desc: "Monte Carlo velocity and scope-creep forecaster surfacing sprint commitment risk before delivery slips.", tags: ["Agile", "Monte Carlo", "Jira"] },
+      { slug: "raci-orphan-ownership-lint", title: "RACI Orphan Ownership Lint", domain: "Delivery & Governance", desc: "Deterministic RACI matrix linter flagging missing Accountable owners and split governance bottlenecks.", tags: ["RACI", "Governance", "Linter"] },
+      { slug: "vendor-sla-breach-ledger", title: "Vendor SLA Breach Ledger", domain: "Delivery & Governance", desc: "Enterprise vendor uptime audit reclassifying short-notice maintenance windows and 30-day credit cliffs.", tags: ["Vendor SLA", "QBR", "FinOps"] },
+      { slug: "spark-sla-skew-diagnostics", title: "Spark SLA Skew Diagnostics", domain: "Data & Payments", desc: "Databricks and Apache Spark partition-skew diagnostic lab comparing 8x hot-key salting against executor autoscaling.", tags: ["Apache Spark", "Databricks", "SLA"] },
+      { slug: "upi-contract-drift-gate", title: "UPI Contract Drift Gate", domain: "Data & Payments", desc: "OpenAPI and JSON schema drift gate preventing silent breaking changes across UPI REST payment contracts.", tags: ["UPI", "OpenAPI", "Swagger"] },
+      { slug: "powerbi-kpi-reconciliation-diff", title: "Power BI KPI Reconciliation Diff", domain: "Data & Payments", desc: "Multi-grain Power BI vs SQL warehouse diff catching Simpson-paradox offset drift and stale caches.", tags: ["Power BI", "SQL", "KPI Audit"] },
+      { slug: "zapier-webhook-idempotency-lab", title: "Zapier Webhook Idempotency Lab", domain: "Data & Payments", desc: "Webhook idempotency lab auditing duplicate side effects, TTL eviction floors, and stale-event regressions.", tags: ["Webhooks", "Idempotency", "Automation"] }
+    ];
+
+    // Theme Mode Toggle
+    const modeBtn = document.getElementById("modeToggle");
+    modeBtn.addEventListener("click", () => {
+      const isDark = document.body.classList.toggle("dark");
+      modeBtn.textContent = isDark ? "Sunlit Linen" : "Warm Espresso";
     });
-    let activeFilter = "ALL";
-    const cards = Array.from(document.querySelectorAll(".repo-card"));
-    function applyFilters() {
-      const q = document.getElementById("searchInput").value.trim().toLowerCase();
-      cards.forEach((card) => {
-        const matchFilter =
-          activeFilter === "ALL" ||
-          card.dataset.tier === activeFilter ||
-          card.dataset.domain === activeFilter;
-        const matchQuery = !q || card.dataset.search.includes(q);
-        card.style.display = (matchFilter && matchQuery) ? "" : "none";
+
+    // Render "My Craft" Tabs
+    const craftTabsEl = document.getElementById("craftTabs");
+    const craftMetersEl = document.getElementById("craftMeters");
+    const craftNoteEl = document.getElementById("craftNote");
+    let activeCraft = Object.keys(CRAFT)[0];
+
+    function renderCraft() {
+      craftTabsEl.innerHTML = Object.keys(CRAFT).map(k =>
+        `<button class="craft-tab ${k === activeCraft ? 'active' : ''}" type="button" data-craft="${k}">${k}</button>`
+      ).join("");
+      const d = CRAFT[activeCraft];
+      craftMetersEl.innerHTML = d.meters.map(([label, pct]) => `
+        <div class="meter-row">
+          <div class="meter-head"><span>${label}</span><span>${pct}%</span></div>
+          <div class="meter-track"><div class="meter-fill" style="width:${pct}%"></div></div>
+        </div>
+      `).join("");
+      craftNoteEl.innerHTML = `
+        <h3>${d.title}</h3>
+        <p>${d.summary}</p>
+        <div class="tool-chips">${d.tools.map(t => `<span class="tool-chip">${t}</span>`).join("")}</div>
+      `;
+      craftTabsEl.querySelectorAll(".craft-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCraft = btn.dataset.craft;
+          renderCraft();
+        });
       });
     }
-    document.querySelectorAll(".filter-btn").forEach((btn) => {
+    renderCraft();
+
+    // Render Filterable Systems Gallery
+    const domains = ["All", "GenAI & Cloud", "Delivery & Governance", "Data & Payments"];
+    let activeDomain = "All";
+    const filterBar = document.getElementById("filterBar");
+    const galleryGrid = document.getElementById("galleryGrid");
+    const searchInput = document.getElementById("searchInput");
+
+    function renderGallery() {
+      const q = searchInput.value.trim().toLowerCase();
+      filterBar.innerHTML = domains.map(dom =>
+        `<button class="filter-pill ${dom === activeDomain ? 'active' : ''}" type="button" data-dom="${dom}">${dom}</button>`
+      ).join("");
+
+      const filtered = SYSTEMS.filter(s => {
+        const domOk = activeDomain === "All" || s.domain === activeDomain;
+        const text = (s.title + " " + s.desc + " " + s.domain + " " + s.tags.join(" ")).toLowerCase();
+        return domOk && (!q || text.includes(q));
+      });
+
+      galleryGrid.innerHTML = filtered.map(s => `
+        <article class="sys-card">
+          <div>
+            <span class="sys-domain">${s.domain}</span>
+            <h3>${s.title}</h3>
+            <p>${s.desc}</p>
+          </div>
+          <div>
+            <div class="tool-chips" style="margin-bottom:14px;">${s.tags.map(t => `<span class="tool-chip">${t}</span>`).join("")}</div>
+            <div class="card-links">
+              <a class="live" href="https://navyasriamand.github.io/${s.slug}/" target="_blank" rel="noopener">Live Explorer</a>
+              <a href="https://github.com/NavyasriAmand/${s.slug}" target="_blank" rel="noopener">GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      filterBar.querySelectorAll(".filter-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeDomain = btn.dataset.dom;
+          renderGallery();
+        });
+      });
+    }
+    searchInput.addEventListener("input", renderGallery);
+    renderGallery();
+
+    // Floating Right-Edge Quick-Jump Rail
+    document.querySelectorAll(".rail-pill").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeFilter = btn.dataset.filter;
-        applyFilters();
+        activeDomain = btn.dataset.jump;
+        renderGallery();
+        document.getElementById("systems").scrollIntoView({ behavior: "smooth" });
       });
     });
-    document.getElementById("searchInput").addEventListener("input", applyFilters);
   </script>
 </body>
 </html>
