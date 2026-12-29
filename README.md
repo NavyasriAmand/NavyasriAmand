@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://navyasriamand.github.io/NavyasriAmand/"><img src="https://img.shields.io/badge/Portfolio-Live%20Showcase-B08D57?style=flat-square&labelColor=1F1913" alt="Live Portfolio" /></a>
   <a href="https://github.com/NavyasriAmand?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-6B563B?style=flat-square&labelColor=1F1913" alt="GitHub Repositories" /></a>
-  <a href="mailto:navyawork8121@gmail.com"><img src="https://img.shields.io/badge/Contact-navyawork8121%40gmail.com-4A3C2B?style=flat-square&labelColor=1F1913" alt="Email Contact" /></a>
+  <a href="mailto:navyasri.amand@mycvcareer.com"><img src="https://img.shields.io/badge/Contact-navyawork8121%40gmail.com-4A3C2B?style=flat-square&labelColor=1F1913" alt="Email Contact" /></a>
 </p>
 
 ### About Me
